@@ -27,4 +27,4 @@ I test web applications in authorized labs and document every finding so it can 
 
 ## Contact
 
-- Email: www.mehranparvizi57@gmail.com
+- Email: mehranparvizi57@gmail.com
