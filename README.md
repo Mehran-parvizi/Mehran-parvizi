@@ -34,6 +34,10 @@ I test web applications in authorized labs and document every finding so it can 
 - API security testing
 - Python automation for recon
 
+## Security research
+
+- Reported SSRF guard bypass in Mealie (GHSA-5gmf-vwff-4xjp, High) — pending disclosure.
+
 ## Contact
 
 - Email: mehranparvizi57@gmail.com
